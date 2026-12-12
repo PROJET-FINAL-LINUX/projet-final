@@ -1,7 +1,9 @@
-
 name: docker
 
 on:
+  push:
+    branches:
+      - feat/docker-actions
   pull_request:
 
 jobs:
